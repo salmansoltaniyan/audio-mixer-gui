@@ -1,0 +1,12 @@
+name: audio-mixer
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - ffmpeg
+  - pip
+  - pip:
+    - numpy>=1.21.0
+    - pygame>=2.1.0
+    - pydub>=0.25.1
